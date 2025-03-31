@@ -32,11 +32,11 @@ OpenAPI 提供基于 HTTPS 的完整投屏解决方案，支持通过接口请�
 3. 通过临时Token使用投屏接口实现投屏功能接入，完成大屏观看
 4. 通过临时Token使用投屏播控接口实现视频内容播控，如暂停、播放、停止、设置进度等
 
-## OpenApi 接入流程
+## 四、OpenApi 接入流程
 鉴权、设备发现与连接、内容推送、播放状态查询、播控
 ![whiteboard_exported_image](https://github.com/user-attachments/assets/3ba0483a-301c-44f8-bf98-8b42c5094476)
 
-## API 速查表
+## 五、API 速查表
 ### 鉴权类
 接口名称 | 方法 | 路径 | 功能
 -- | -- | -- | --
